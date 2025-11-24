@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, MessageSquare, Database, ArrowRight } from 'lucide-react';
+import { Mail, MessageSquare, Database, ArrowRight, Phone, Linkedin } from 'lucide-react';
 import Card from '../components/Card';
 
 const Home = () => {
@@ -59,6 +59,42 @@ const Home = () => {
                         </Link>
                     );
                 })}
+            </div>
+
+            <div className="mt-12 pt-8 border-t border-gray-200">
+                <Card className="bg-gradient-to-r from-gray-50 to-white border-gray-200">
+                    <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div>
+                            <h2 className="text-lg font-semibold text-gray-900">Submission Details</h2>
+                            <p className="text-sm text-gray-500 mt-1">Submitted by Aniket Nikam</p>
+                        </div>
+                        <div className="flex flex-wrap gap-4 md:gap-8 text-sm text-gray-600">
+                            <div className="flex items-center gap-2">
+                                <span className="p-2 bg-blue-50 text-blue-600 rounded-lg">
+                                    <Mail className="w-4 h-4" />
+                                </span>
+                                <span>aniketikam341@gmail.com</span>
+                            </div>
+                            <div className="flex items-center gap-2">
+                                <span className="p-2 bg-green-50 text-green-600 rounded-lg">
+                                    <Phone className="w-4 h-4" />
+                                </span>
+                                <span>9209067817</span>
+                            </div>
+                            <a
+                                href="https://www.linkedin.com/in/nikamaniket/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="flex items-center gap-2 hover:text-blue-600 transition-colors"
+                            >
+                                <span className="p-2 bg-blue-50 text-blue-700 rounded-lg">
+                                    <Linkedin className="w-4 h-4" />
+                                </span>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                        </div>
+                    </div>
+                </Card>
             </div>
         </div>
     );
